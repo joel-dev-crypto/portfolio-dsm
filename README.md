@@ -1,50 +1,11 @@
-# Portfólio Digital - DSM
+# Exercícios de Lógica de Programação
 
-## Sobre mim
+Este diretório reúne exercícios desenvolvidos em duas linguagens:
 
-Meu nome é Joel Gonçalves e sou estudante do curso de Desenvolvimento de Software Multiplataforma (DSM) da FATEC Indaiatuba.
+- `python/`: exercícios em Python (`ex01.py` a `ex20.py`).
+- `visualg/`: exercícios em Visualg (`ex01.alg` a `ex20.alg`).
+- `exercicios.py`: arquivo complementar presente no material original.
 
-Este portfólio tem como objetivo registrar meu processo de aprendizagem durante o curso, apresentando atividades, exercícios, projetos e conhecimentos desenvolvidos ao longo da minha formação.
+## Organização
 
-## Formação
-
-- Curso: Desenvolvimento de Software Multiplataforma (DSM)
-- Instituição: FATEC Indaiatuba
-- Ano: 2026
-
-## Perfil Acadêmico e Profissional
-
-Sou estudante de Desenvolvimento de Software Multiplataforma (DSM) e estou desenvolvendo conhecimentos na área de tecnologia, programação e desenvolvimento de software.
-
-## Contatos
-
-- GitHub: joel-dev-crypto
-- joelgoncalvesdesouza50@gmail.com
-
-## Conteúdos
-
-### Capítulo 1
-Avaliação de introdução à lógica de programação.
-
-### Capítulo 2
-Avaliação relacionados aos tópicos preliminares da programação.
-
-### Capítulo 3
-Estruturas de controle:
-- Estrutura sequencial
-- Estrutura de seleção
-- Estrutura de repetição
-
-## Tecnologias
-
-- Python
-- HTML
-- CSS
-- Git
-- GitHub
-
-## Projetos
-
-Esta seção será atualizada durante o curso com novos projetos e atividades.
-
-## Diário de Bordo 
+Os exercícios estão separados por linguagem para facilitar a leitura, execução e consulta durante o curso de Desenvolvimento de Software Multiplataforma (DSM).
